@@ -1,0 +1,24 @@
+$folders = @(
+    "ai_engine/dataset/raw",
+    "ai_engine/dataset/processed",
+    "ai_engine/dataset/external",
+    "ai_engine/notebooks",
+    "ai_engine/models",
+    "ai_engine/training",
+    "ai_engine/evaluation",
+    "ai_engine/inference",
+    "backend/app/api",
+    "backend/app/core",
+    "backend/app/database",
+    "backend/app/models",
+    "backend/app/schemas",
+    "backend/app/services",
+    "backend/tests",
+    "frontend",
+    "docs",
+    "scripts"
+)
+
+foreach ($folder in $folders) {
+    New-Item -ItemType File -Force -Path "$folder/.gitkeep" | Out-Null
+}
