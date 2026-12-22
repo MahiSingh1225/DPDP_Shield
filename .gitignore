@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Machine Learning
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.pkl
+
+# Datasets
+ai_engine/dataset/raw/*
+ai_engine/dataset/processed/*
+
+# Frontend
+node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

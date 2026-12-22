@@ -1,0 +1,36 @@
+# Backend
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# Database
+sqlalchemy
+psycopg[binary]
+
+# Authentication and security
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+
+# Environment variables
+python-dotenv
+
+# Data processing
+numpy
+pandas
+scikit-learn
+
+# NLP
+transformers
+datasets
+tokenizers
+spacy
+
+# PII detection
+presidio-analyzer
+presidio-anonymizer
+
+# Testing
+pytest
+httpx
