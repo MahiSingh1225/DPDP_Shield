@@ -33,7 +33,7 @@ categories = {
     "ADDRESS": lambda i: random.choice(cities),
     "DOB": lambda i: f"{i+1:02d}/05/200{i%10}",
     "BANK_ACCOUNT": lambda i: f"000000000000{i:04d}",
-    "IFSC": lambda i: f"DEMO00000{i:03d}",
+    "IFSC": lambda i: f"DEMO0{i:06d}",
     "UPI": lambda i: f"user{i}@upi",
     "PASSPORT": lambda i: f"T{i:07d}",
     "VOTER_ID": lambda i: f"ABC{i:07d}"

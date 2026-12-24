@@ -7,7 +7,7 @@ PII_0027,Please send the document to user7@example.com.,EMAIL,synthetic_user_pro
 PII_0017,You can contact me at 9000000006.,PHONE,synthetic_user_prompt
 PII_0075,My bank account number is 0000000000000004.,BANK_ACCOUNT,synthetic_user_prompt
 PII_0100,My UPI ID is user9@upi.,UPI,synthetic_user_prompt
-PII_0087,The bank IFSC code is DEMO00000006.,IFSC,synthetic_user_prompt
+PII_0087,The bank IFSC code is DEMO0000006.,IFSC,synthetic_user_prompt
 PII_0109,My passport number is T0000008.,PASSPORT,synthetic_user_prompt
 PII_0002,My name is Aarav Sharma. Please prepare my application.,PERSON,synthetic_user_prompt
 PII_0063,My date of birth is 03/05/2002.,DOB,synthetic_user_prompt
@@ -46,9 +46,9 @@ PII_0068,My date of birth is 08/05/2007.,DOB,synthetic_user_prompt
 PII_0115,My voter ID is ABC0000004.,VOTER_ID,synthetic_user_prompt
 PII_0060,"My residential address is Example Street, Delhi.",ADDRESS,synthetic_user_prompt
 PII_0077,My bank account number is 0000000000000006.,BANK_ACCOUNT,synthetic_user_prompt
-PII_0083,The bank IFSC code is DEMO00000002.,IFSC,synthetic_user_prompt
+PII_0083,The bank IFSC code is DEMO0000002.,IFSC,synthetic_user_prompt
 PII_0053,"My residential address is Demo Nagar, Kanpur.",ADDRESS,synthetic_user_prompt
-PII_0086,The bank IFSC code is DEMO00000005.,IFSC,synthetic_user_prompt
+PII_0086,The bank IFSC code is DEMO0000005.,IFSC,synthetic_user_prompt
 PII_0066,My date of birth is 06/05/2005.,DOB,synthetic_user_prompt
 PII_0035,My Aadhaar number is 000000000004.,AADHAAR,synthetic_user_prompt
 PII_0072,My bank account number is 0000000000000001.,BANK_ACCOUNT,synthetic_user_prompt
@@ -65,21 +65,21 @@ PII_0023,Please send the document to user3@example.com.,EMAIL,synthetic_user_pro
 PII_0048,My PAN number is ABCDE0007F.,PAN,synthetic_user_prompt
 PII_0106,My passport number is T0000005.,PASSPORT,synthetic_user_prompt
 PII_0079,My bank account number is 0000000000000008.,BANK_ACCOUNT,synthetic_user_prompt
-PII_0088,The bank IFSC code is DEMO00000007.,IFSC,synthetic_user_prompt
+PII_0088,The bank IFSC code is DEMO0000007.,IFSC,synthetic_user_prompt
 PII_0102,My passport number is T0000001.,PASSPORT,synthetic_user_prompt
-PII_0085,The bank IFSC code is DEMO00000004.,IFSC,synthetic_user_prompt
+PII_0085,The bank IFSC code is DEMO0000004.,IFSC,synthetic_user_prompt
 PII_0094,My UPI ID is user3@upi.,UPI,synthetic_user_prompt
 PII_0091,My UPI ID is user0@upi.,UPI,synthetic_user_prompt
 PII_0118,My voter ID is ABC0000007.,VOTER_ID,synthetic_user_prompt
-PII_0082,The bank IFSC code is DEMO00000001.,IFSC,synthetic_user_prompt
+PII_0082,The bank IFSC code is DEMO0000001.,IFSC,synthetic_user_prompt
 PII_0030,Please send the document to user10@example.com.,EMAIL,synthetic_user_prompt
-PII_0089,The bank IFSC code is DEMO00000008.,IFSC,synthetic_user_prompt
+PII_0089,The bank IFSC code is DEMO0000008.,IFSC,synthetic_user_prompt
 PII_0009,My name is Priya Verma. Please prepare my application.,PERSON,synthetic_user_prompt
 PII_0025,Please send the document to user5@example.com.,EMAIL,synthetic_user_prompt
 PII_0074,My bank account number is 0000000000000003.,BANK_ACCOUNT,synthetic_user_prompt
 PII_0047,My PAN number is ABCDE0006F.,PAN,synthetic_user_prompt
 PII_0080,My bank account number is 0000000000000009.,BANK_ACCOUNT,synthetic_user_prompt
-PII_0081,The bank IFSC code is DEMO00000000.,IFSC,synthetic_user_prompt
+PII_0081,The bank IFSC code is DEMO0000000.,IFSC,synthetic_user_prompt
 PII_0038,My Aadhaar number is 000000000007.,AADHAAR,synthetic_user_prompt
 PII_0071,My bank account number is 0000000000000000.,BANK_ACCOUNT,synthetic_user_prompt
 PII_0011,You can contact me at 9000000000.,PHONE,synthetic_user_prompt
@@ -115,7 +115,7 @@ PII_0058,"My residential address is Example Street, Delhi.",ADDRESS,synthetic_us
 PII_0029,Please send the document to user9@example.com.,EMAIL,synthetic_user_prompt
 PII_0054,"My residential address is Demo Nagar, Kanpur.",ADDRESS,synthetic_user_prompt
 PII_0070,My date of birth is 10/05/2009.,DOB,synthetic_user_prompt
-PII_0090,The bank IFSC code is DEMO00000009.,IFSC,synthetic_user_prompt
-PII_0084,The bank IFSC code is DEMO00000003.,IFSC,synthetic_user_prompt
+PII_0090,The bank IFSC code is DEMO0000009.,IFSC,synthetic_user_prompt
+PII_0084,The bank IFSC code is DEMO0000003.,IFSC,synthetic_user_prompt
 PII_0092,My UPI ID is user1@upi.,UPI,synthetic_user_prompt
 PII_0026,Please send the document to user6@example.com.,EMAIL,synthetic_user_prompt
