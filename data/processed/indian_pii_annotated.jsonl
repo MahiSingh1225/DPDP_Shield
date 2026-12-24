@@ -1,0 +1,120 @@
+{"id": "PII_0024", "text": "Please send the document to user4@example.com.", "entities": [{"start": 28, "end": 45, "label": "EMAIL", "text": "user4@example.com"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0064", "text": "My date of birth is 04/05/2003.", "entities": [{"start": 20, "end": 30, "label": "DOB", "text": "04/05/2003"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0007", "text": "My name is Priya Verma. Please prepare my application.", "entities": [{"start": 11, "end": 22, "label": "PERSON", "text": "Priya Verma"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0010", "text": "My name is Kavya Mehta. Please prepare my application.", "entities": [{"start": 11, "end": 22, "label": "PERSON", "text": "Kavya Mehta"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0027", "text": "Please send the document to user7@example.com.", "entities": [{"start": 28, "end": 45, "label": "EMAIL", "text": "user7@example.com"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0017", "text": "You can contact me at 9000000006.", "entities": [{"start": 22, "end": 32, "label": "PHONE", "text": "9000000006"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0075", "text": "My bank account number is 0000000000000004.", "entities": [{"start": 26, "end": 42, "label": "BANK_ACCOUNT", "text": "0000000000000004"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0100", "text": "My UPI ID is user9@upi.", "entities": [{"start": 13, "end": 22, "label": "UPI", "text": "user9@upi"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0087", "text": "The bank IFSC code is DEMO00000006.", "entities": [{"start": 22, "end": 34, "label": "IFSC", "text": "DEMO00000006"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0109", "text": "My passport number is T0000008.", "entities": [{"start": 22, "end": 30, "label": "PASSPORT", "text": "T0000008"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0002", "text": "My name is Aarav Sharma. Please prepare my application.", "entities": [{"start": 11, "end": 23, "label": "PERSON", "text": "Aarav Sharma"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0063", "text": "My date of birth is 03/05/2002.", "entities": [{"start": 20, "end": 30, "label": "DOB", "text": "03/05/2002"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0101", "text": "My passport number is T0000000.", "entities": [{"start": 22, "end": 30, "label": "PASSPORT", "text": "T0000000"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0107", "text": "My passport number is T0000006.", "entities": [{"start": 22, "end": 30, "label": "PASSPORT", "text": "T0000006"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0067", "text": "My date of birth is 07/05/2006.", "entities": [{"start": 20, "end": 30, "label": "DOB", "text": "07/05/2006"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0096", "text": "My UPI ID is user5@upi.", "entities": [{"start": 13, "end": 22, "label": "UPI", "text": "user5@upi"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0114", "text": "My voter ID is ABC0000003.", "entities": [{"start": 15, "end": 25, "label": "VOTER_ID", "text": "ABC0000003"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0032", "text": "My Aadhaar number is 000000000001.", "entities": [{"start": 21, "end": 33, "label": "AADHAAR", "text": "000000000001"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0019", "text": "You can contact me at 9000000008.", "entities": [{"start": 22, "end": 32, "label": "PHONE", "text": "9000000008"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0051", "text": "My residential address is Fictional Enclave, Jaipur.", "entities": [{"start": 26, "end": 51, "label": "ADDRESS", "text": "Fictional Enclave, Jaipur"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0022", "text": "Please send the document to user2@example.com.", "entities": [{"start": 28, "end": 45, "label": "EMAIL", "text": "user2@example.com"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0113", "text": "My voter ID is ABC0000002.", "entities": [{"start": 15, "end": 25, "label": "VOTER_ID", "text": "ABC0000002"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0008", "text": "My name is Arjun Yadav. Please prepare my application.", "entities": [{"start": 11, "end": 22, "label": "PERSON", "text": "Arjun Yadav"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0037", "text": "My Aadhaar number is 000000000006.", "entities": [{"start": 21, "end": 33, "label": "AADHAAR", "text": "000000000006"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0112", "text": "My voter ID is ABC0000001.", "entities": [{"start": 15, "end": 25, "label": "VOTER_ID", "text": "ABC0000001"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0052", "text": "My residential address is Demo Nagar, Kanpur.", "entities": [{"start": 26, "end": 44, "label": "ADDRESS", "text": "Demo Nagar, Kanpur"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0040", "text": "My Aadhaar number is 000000000009.", "entities": [{"start": 21, "end": 33, "label": "AADHAAR", "text": "000000000009"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0031", "text": "My Aadhaar number is 000000000000.", "entities": [{"start": 21, "end": 33, "label": "AADHAAR", "text": "000000000000"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0116", "text": "My voter ID is ABC0000005.", "entities": [{"start": 15, "end": 25, "label": "VOTER_ID", "text": "ABC0000005"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0050", "text": "My PAN number is ABCDE0009F.", "entities": [{"start": 17, "end": 27, "label": "PAN", "text": "ABCDE0009F"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0033", "text": "My Aadhaar number is 000000000002.", "entities": [{"start": 21, "end": 33, "label": "AADHAAR", "text": "000000000002"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0105", "text": "My passport number is T0000004.", "entities": [{"start": 22, "end": 30, "label": "PASSPORT", "text": "T0000004"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0073", "text": "My bank account number is 0000000000000002.", "entities": [{"start": 26, "end": 42, "label": "BANK_ACCOUNT", "text": "0000000000000002"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0062", "text": "My date of birth is 02/05/2001.", "entities": [{"start": 20, "end": 30, "label": "DOB", "text": "02/05/2001"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0056", "text": "My residential address is Sample Colony, Varanasi.", "entities": [{"start": 26, "end": 49, "label": "ADDRESS", "text": "Sample Colony, Varanasi"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0093", "text": "My UPI ID is user2@upi.", "entities": [{"start": 13, "end": 22, "label": "UPI", "text": "user2@upi"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0120", "text": "My voter ID is ABC0000009.", "entities": [{"start": 15, "end": 25, "label": "VOTER_ID", "text": "ABC0000009"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0057", "text": "My residential address is Example Street, Delhi.", "entities": [{"start": 26, "end": 47, "label": "ADDRESS", "text": "Example Street, Delhi"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0003", "text": "My name is Rohan Mishra. Please prepare my application.", "entities": [{"start": 11, "end": 23, "label": "PERSON", "text": "Rohan Mishra"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0061", "text": "My date of birth is 01/05/2000.", "entities": [{"start": 20, "end": 30, "label": "DOB", "text": "01/05/2000"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0004", "text": "My name is Ananya Gupta. Please prepare my application.", "entities": [{"start": 11, "end": 23, "label": "PERSON", "text": "Ananya Gupta"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0065", "text": "My date of birth is 05/05/2004.", "entities": [{"start": 20, "end": 30, "label": "DOB", "text": "05/05/2004"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0015", "text": "You can contact me at 9000000004.", "entities": [{"start": 22, "end": 32, "label": "PHONE", "text": "9000000004"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0068", "text": "My date of birth is 08/05/2007.", "entities": [{"start": 20, "end": 30, "label": "DOB", "text": "08/05/2007"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0115", "text": "My voter ID is ABC0000004.", "entities": [{"start": 15, "end": 25, "label": "VOTER_ID", "text": "ABC0000004"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0060", "text": "My residential address is Example Street, Delhi.", "entities": [{"start": 26, "end": 47, "label": "ADDRESS", "text": "Example Street, Delhi"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0077", "text": "My bank account number is 0000000000000006.", "entities": [{"start": 26, "end": 42, "label": "BANK_ACCOUNT", "text": "0000000000000006"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0083", "text": "The bank IFSC code is DEMO00000002.", "entities": [{"start": 22, "end": 34, "label": "IFSC", "text": "DEMO00000002"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0053", "text": "My residential address is Demo Nagar, Kanpur.", "entities": [{"start": 26, "end": 44, "label": "ADDRESS", "text": "Demo Nagar, Kanpur"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0086", "text": "The bank IFSC code is DEMO00000005.", "entities": [{"start": 22, "end": 34, "label": "IFSC", "text": "DEMO00000005"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0066", "text": "My date of birth is 06/05/2005.", "entities": [{"start": 20, "end": 30, "label": "DOB", "text": "06/05/2005"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0035", "text": "My Aadhaar number is 000000000004.", "entities": [{"start": 21, "end": 33, "label": "AADHAAR", "text": "000000000004"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0072", "text": "My bank account number is 0000000000000001.", "entities": [{"start": 26, "end": 42, "label": "BANK_ACCOUNT", "text": "0000000000000001"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0041", "text": "My PAN number is ABCDE0000F.", "entities": [{"start": 17, "end": 27, "label": "PAN", "text": "ABCDE0000F"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0039", "text": "My Aadhaar number is 000000000008.", "entities": [{"start": 21, "end": 33, "label": "AADHAAR", "text": "000000000008"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0005", "text": "My name is Ananya Gupta. Please prepare my application.", "entities": [{"start": 11, "end": 23, "label": "PERSON", "text": "Ananya Gupta"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0042", "text": "My PAN number is ABCDE0001F.", "entities": [{"start": 17, "end": 27, "label": "PAN", "text": "ABCDE0001F"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0099", "text": "My UPI ID is user8@upi.", "entities": [{"start": 13, "end": 22, "label": "UPI", "text": "user8@upi"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0119", "text": "My voter ID is ABC0000008.", "entities": [{"start": 15, "end": 25, "label": "VOTER_ID", "text": "ABC0000008"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0018", "text": "You can contact me at 9000000007.", "entities": [{"start": 22, "end": 32, "label": "PHONE", "text": "9000000007"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0043", "text": "My PAN number is ABCDE0002F.", "entities": [{"start": 17, "end": 27, "label": "PAN", "text": "ABCDE0002F"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0097", "text": "My UPI ID is user6@upi.", "entities": [{"start": 13, "end": 22, "label": "UPI", "text": "user6@upi"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0023", "text": "Please send the document to user3@example.com.", "entities": [{"start": 28, "end": 45, "label": "EMAIL", "text": "user3@example.com"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0048", "text": "My PAN number is ABCDE0007F.", "entities": [{"start": 17, "end": 27, "label": "PAN", "text": "ABCDE0007F"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0106", "text": "My passport number is T0000005.", "entities": [{"start": 22, "end": 30, "label": "PASSPORT", "text": "T0000005"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0079", "text": "My bank account number is 0000000000000008.", "entities": [{"start": 26, "end": 42, "label": "BANK_ACCOUNT", "text": "0000000000000008"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0088", "text": "The bank IFSC code is DEMO00000007.", "entities": [{"start": 22, "end": 34, "label": "IFSC", "text": "DEMO00000007"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0102", "text": "My passport number is T0000001.", "entities": [{"start": 22, "end": 30, "label": "PASSPORT", "text": "T0000001"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0085", "text": "The bank IFSC code is DEMO00000004.", "entities": [{"start": 22, "end": 34, "label": "IFSC", "text": "DEMO00000004"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0094", "text": "My UPI ID is user3@upi.", "entities": [{"start": 13, "end": 22, "label": "UPI", "text": "user3@upi"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0091", "text": "My UPI ID is user0@upi.", "entities": [{"start": 13, "end": 22, "label": "UPI", "text": "user0@upi"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0118", "text": "My voter ID is ABC0000007.", "entities": [{"start": 15, "end": 25, "label": "VOTER_ID", "text": "ABC0000007"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0082", "text": "The bank IFSC code is DEMO00000001.", "entities": [{"start": 22, "end": 34, "label": "IFSC", "text": "DEMO00000001"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0030", "text": "Please send the document to user10@example.com.", "entities": [{"start": 28, "end": 46, "label": "EMAIL", "text": "user10@example.com"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0089", "text": "The bank IFSC code is DEMO00000008.", "entities": [{"start": 22, "end": 34, "label": "IFSC", "text": "DEMO00000008"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0009", "text": "My name is Priya Verma. Please prepare my application.", "entities": [{"start": 11, "end": 22, "label": "PERSON", "text": "Priya Verma"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0025", "text": "Please send the document to user5@example.com.", "entities": [{"start": 28, "end": 45, "label": "EMAIL", "text": "user5@example.com"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0074", "text": "My bank account number is 0000000000000003.", "entities": [{"start": 26, "end": 42, "label": "BANK_ACCOUNT", "text": "0000000000000003"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0047", "text": "My PAN number is ABCDE0006F.", "entities": [{"start": 17, "end": 27, "label": "PAN", "text": "ABCDE0006F"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0080", "text": "My bank account number is 0000000000000009.", "entities": [{"start": 26, "end": 42, "label": "BANK_ACCOUNT", "text": "0000000000000009"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0081", "text": "The bank IFSC code is DEMO00000000.", "entities": [{"start": 22, "end": 34, "label": "IFSC", "text": "DEMO00000000"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0038", "text": "My Aadhaar number is 000000000007.", "entities": [{"start": 21, "end": 33, "label": "AADHAAR", "text": "000000000007"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0071", "text": "My bank account number is 0000000000000000.", "entities": [{"start": 26, "end": 42, "label": "BANK_ACCOUNT", "text": "0000000000000000"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0011", "text": "You can contact me at 9000000000.", "entities": [{"start": 22, "end": 32, "label": "PHONE", "text": "9000000000"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0095", "text": "My UPI ID is user4@upi.", "entities": [{"start": 13, "end": 22, "label": "UPI", "text": "user4@upi"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0016", "text": "You can contact me at 9000000005.", "entities": [{"start": 22, "end": 32, "label": "PHONE", "text": "9000000005"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0069", "text": "My date of birth is 09/05/2008.", "entities": [{"start": 20, "end": 30, "label": "DOB", "text": "09/05/2008"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0059", "text": "My residential address is Demo Nagar, Kanpur.", "entities": [{"start": 26, "end": 44, "label": "ADDRESS", "text": "Demo Nagar, Kanpur"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0006", "text": "My name is Rahul Singh. Please prepare my application.", "entities": [{"start": 11, "end": 22, "label": "PERSON", "text": "Rahul Singh"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0034", "text": "My Aadhaar number is 000000000003.", "entities": [{"start": 21, "end": 33, "label": "AADHAAR", "text": "000000000003"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0078", "text": "My bank account number is 0000000000000007.", "entities": [{"start": 26, "end": 42, "label": "BANK_ACCOUNT", "text": "0000000000000007"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0045", "text": "My PAN number is ABCDE0004F.", "entities": [{"start": 17, "end": 27, "label": "PAN", "text": "ABCDE0004F"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0046", "text": "My PAN number is ABCDE0005F.", "entities": [{"start": 17, "end": 27, "label": "PAN", "text": "ABCDE0005F"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0013", "text": "You can contact me at 9000000002.", "entities": [{"start": 22, "end": 32, "label": "PHONE", "text": "9000000002"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0049", "text": "My PAN number is ABCDE0008F.", "entities": [{"start": 17, "end": 27, "label": "PAN", "text": "ABCDE0008F"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0012", "text": "You can contact me at 9000000001.", "entities": [{"start": 22, "end": 32, "label": "PHONE", "text": "9000000001"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0014", "text": "You can contact me at 9000000003.", "entities": [{"start": 22, "end": 32, "label": "PHONE", "text": "9000000003"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0103", "text": "My passport number is T0000002.", "entities": [{"start": 22, "end": 30, "label": "PASSPORT", "text": "T0000002"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0108", "text": "My passport number is T0000007.", "entities": [{"start": 22, "end": 30, "label": "PASSPORT", "text": "T0000007"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0028", "text": "Please send the document to user8@example.com.", "entities": [{"start": 28, "end": 45, "label": "EMAIL", "text": "user8@example.com"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0020", "text": "You can contact me at 9000000009.", "entities": [{"start": 22, "end": 32, "label": "PHONE", "text": "9000000009"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0111", "text": "My voter ID is ABC0000000.", "entities": [{"start": 15, "end": 25, "label": "VOTER_ID", "text": "ABC0000000"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0044", "text": "My PAN number is ABCDE0003F.", "entities": [{"start": 17, "end": 27, "label": "PAN", "text": "ABCDE0003F"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0055", "text": "My residential address is Sample Colony, Varanasi.", "entities": [{"start": 26, "end": 49, "label": "ADDRESS", "text": "Sample Colony, Varanasi"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0117", "text": "My voter ID is ABC0000006.", "entities": [{"start": 15, "end": 25, "label": "VOTER_ID", "text": "ABC0000006"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0021", "text": "Please send the document to user1@example.com.", "entities": [{"start": 28, "end": 45, "label": "EMAIL", "text": "user1@example.com"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0110", "text": "My passport number is T0000009.", "entities": [{"start": 22, "end": 30, "label": "PASSPORT", "text": "T0000009"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0098", "text": "My UPI ID is user7@upi.", "entities": [{"start": 13, "end": 22, "label": "UPI", "text": "user7@upi"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0001", "text": "My name is Priya Verma. Please prepare my application.", "entities": [{"start": 11, "end": 22, "label": "PERSON", "text": "Priya Verma"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0104", "text": "My passport number is T0000003.", "entities": [{"start": 22, "end": 30, "label": "PASSPORT", "text": "T0000003"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0036", "text": "My Aadhaar number is 000000000005.", "entities": [{"start": 21, "end": 33, "label": "AADHAAR", "text": "000000000005"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0076", "text": "My bank account number is 0000000000000005.", "entities": [{"start": 26, "end": 42, "label": "BANK_ACCOUNT", "text": "0000000000000005"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0058", "text": "My residential address is Example Street, Delhi.", "entities": [{"start": 26, "end": 47, "label": "ADDRESS", "text": "Example Street, Delhi"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0029", "text": "Please send the document to user9@example.com.", "entities": [{"start": 28, "end": 45, "label": "EMAIL", "text": "user9@example.com"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0054", "text": "My residential address is Demo Nagar, Kanpur.", "entities": [{"start": 26, "end": 44, "label": "ADDRESS", "text": "Demo Nagar, Kanpur"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0070", "text": "My date of birth is 10/05/2009.", "entities": [{"start": 20, "end": 30, "label": "DOB", "text": "10/05/2009"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0090", "text": "The bank IFSC code is DEMO00000009.", "entities": [{"start": 22, "end": 34, "label": "IFSC", "text": "DEMO00000009"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0084", "text": "The bank IFSC code is DEMO00000003.", "entities": [{"start": 22, "end": 34, "label": "IFSC", "text": "DEMO00000003"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0092", "text": "My UPI ID is user1@upi.", "entities": [{"start": 13, "end": 22, "label": "UPI", "text": "user1@upi"}], "scenario": "synthetic_user_prompt"}
+{"id": "PII_0026", "text": "Please send the document to user6@example.com.", "entities": [{"start": 28, "end": 45, "label": "EMAIL", "text": "user6@example.com"}], "scenario": "synthetic_user_prompt"}
